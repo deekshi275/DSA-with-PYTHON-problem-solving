@@ -77,18 +77,31 @@
 # for i in range(5,5,-1):
 #     print(i)
 
-a = 'deekshi'
-res = ''
-n = len(a)-1
-for i in range(n,-1,-1):
-    res = res + a[i]
+# a = 'deekshi'
+# res = ''
+# n = len(a)-1
+# for i in range(n,-1,-1):
+#     res = res + a[i]
+#
+# print(res)
 
-print(res)
+#
+# while n>=0:
+#     res += a[n]
+#     n-=1
+# print(res)3
+#
 
+# a = 1234
+# i =-1
+# while a>=i:
+#     rev = a%10
+#     temp = (rev*10 )+ rev
+#     print(rev ,end='')
+#     a = a//10
+#     i+=1
 
-while n>=0:
-    res += a[n]
-    n-=1
-print(res)
+# print(int((str(a)[::-1])))
+
 
 
