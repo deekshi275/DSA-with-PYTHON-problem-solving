@@ -146,7 +146,7 @@ from itertools import count
     #     k+=1
 
 
-
+#
 # def revers(n):
 #     res = 0
 #     while n!=0:
@@ -225,22 +225,20 @@ from itertools import count
 
 
 
-def fact_count(n):
-    count = 0
-    for i in range(1,n+1):
-        if n%i==0:
-            count+=1
-    return count
-
-if __name__=='__main__':
-    for i in range(1,10000):
-        count = 0
-        num = i
-        fact = fact_count(i)
-        if fact==2:
-            count+=1
-
-
+# def fact_count(n):
+#     count = 0
+#     for i in range(1,n+1):
+#         if n%i==0:
+#             count+=1
+#     return count
+#
+# if __name__=='__main__':
+#     for i in range(1,10000):
+#         count = 0
+#         num = i
+#         fact = fact_count(i)
+#         if fact==2:
+#             count+=1
 
 
 
