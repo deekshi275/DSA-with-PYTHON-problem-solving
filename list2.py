@@ -31,3 +31,12 @@
 #         break
 # print(index)
 
+arr = [2,1,5,1,3,2]
+k = 7
+
+win_sum = 0
+max_len = 0
+left = 0
+
+for i in range(len(arr)):
+    win_sum-=arr[i]

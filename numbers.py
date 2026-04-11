@@ -144,9 +144,6 @@ from itertools import count
     #     if count==50:
     #         break
     #     k+=1
-
-
-#
 # def revers(n):
 #     res = 0
 #     while n!=0:
