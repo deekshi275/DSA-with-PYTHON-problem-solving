@@ -63,8 +63,8 @@ s4= "@#$%^&"
 # print(s3.isalnum())
 # print(s4.isalnum())
 
-print(s.isnumeric())
-print(s1.isnumeric())
-print(s2.isnumeric())
-print(s3.isnumeric())
-print(s4.isnumeric())
+# print(s.isnumeric())
+# print(s1.isnumeric())
+# print(s2.isnumeric())
+# print(s3.isnumeric())
+# print(s4.isnumeric())
